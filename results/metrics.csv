@@ -1,0 +1,5 @@
+Model,execution_accuracy,sql_error_rate,join_accuracy,aggregation_accuracy,Peak VRAM (GiB)
+Schema only,0.410,0.355,0.198,0.509,NaN
+Three examples,0.470,0.335,0.219,0.491,NaN
+QLoRA schema only,0.510,0.310,0.208,0.543,6.031
+QLoRA three examples,0.495,0.320,0.229,0.517,6.031
