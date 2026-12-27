@@ -1,0 +1,30 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+
+# Local data and model artifacts
+spider_data/
+*.sqlite
+*.db
+spider_qlora_adapter/
+spider_qlora_checkpoints/
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Logs and local outputs
+wandb/
+mlruns/
+*.log
+results/predictions.csv
+
+
+results/rerun/
