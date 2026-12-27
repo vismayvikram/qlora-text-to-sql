@@ -1,0 +1,6 @@
+Question,Correct SQL,QLoRA SQL
+Show the name and the release year of the song...,"SELECT song_name ,  song_release_year FROM sin...","SELECT T1.song_name ,  T2.song_release_year FR..."
+How many singers are from each country?,"SELECT country ,  count(*) FROM singer GROUP B...","SELECT count(*) ,  Country FROM singer GROUP B..."
+List all song names by singers above the avera...,SELECT song_name FROM singer WHERE age  >  (SE...,SELECT T2.song_name FROM singer AS T1 JOIN sin...
+What are all the song names by singers who are...,SELECT song_name FROM singer WHERE age  >  (SE...,SELECT T2.song_name FROM singer AS T1 JOIN sin...
+What is the maximum capacity and the average o...,"select max(capacity), average from stadium","SELECT max(capacity) ,  avg(capacity) FROM sta..."
